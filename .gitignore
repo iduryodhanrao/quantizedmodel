@@ -1,0 +1,3 @@
+#ignore quantized_llm_model folder and its contents
+quantized_llm_model/
+
